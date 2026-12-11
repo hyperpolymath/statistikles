@@ -4,7 +4,7 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/TagBot.yml':
-        - 'juliaregistries/tagbot@v1.26.1'
+        - 'juliaregistries/tagbot@v1.26.2'
     '.github/workflows/agda.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/boj-build.yml':
@@ -144,9 +144,9 @@ dependencies:
         commit: 'sha1-da908477b5db94c10ffce8cfea9f2b3b9d5db687'
         owner_id: 53965732
         repo_id: 202020219
-    'juliaregistries/tagbot@v1.26.1':
-        ref: 'v1.26.1'
-        commit: 'sha1-a761b867f05e7e410011ab16b244f2fffec16c85'
+    'juliaregistries/tagbot@v1.26.2':
+        ref: 'v1.26.2'
+        commit: 'sha1-682b46547e8bf5a1052e35b8ef8b457cb1449339'
         owner_id: 31455341
         repo_id: 180715061
     'mlugg/setup-zig@v2.2.1':
