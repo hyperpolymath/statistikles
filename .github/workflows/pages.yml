@@ -70,7 +70,7 @@ jobs:
         # Currently paired at upload-pages-artifact v5.0.0 / deploy-pages
         # v5.0.1 (the v3 -> v5 pairing). The older note here about not bumping
         # until Pages was enabled is superseded: Pages is on and deploying.
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: '_site'
   deploy:
